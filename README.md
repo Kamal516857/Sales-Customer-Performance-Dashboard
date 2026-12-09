@@ -9,7 +9,7 @@ year.
 ## Dashboard Preview
 
 ![Sales and Customer Performance
-Dashboard](https://github.com/Kamal516857/Sales-Customer-Performance-Dashboard/blob/main/Dashboard_.jpg)
+Dashboard](https://github.com/Kamal516857/Sales-Customer-Performance-Dashboard/blob/main/Screenshots/Preview_Dashboard.jpg)
 
 
 ## Project Overview
