@@ -9,11 +9,8 @@ year.
 ## Dashboard Preview
 
 ![Sales and Customer Performance
-Dashboard](screenshots/dashboard_preview.png)
+Dashboard](https://github.com/Kamal516857/Sales-Customer-Performance-Dashboard/blob/main/Dashboard_.jpg)
 
-> Add your dashboard screenshot to the repository at
-> `screenshots/dashboard_preview.png` so the preview above displays
-> correctly on GitHub.
 
 ## Project Overview
 
@@ -218,9 +215,8 @@ Sales-Customer-Performance-Dashboard/
 ├── dashboard/
 │   └── Sales_Customer_Performance_Dashboard.pbix
 ├── screenshots/
-│   └── dashboard_preview.png
-└── report/
-    └── Executive_Insight_Summary.pdf
+    └── dashboard_preview.png
+
 ```
 
 ## How to View the Dashboard
@@ -233,22 +229,7 @@ Sales-Customer-Performance-Dashboard/
 5.  Use the Segment, Category, and Year slicers to explore the
     dashboard.
 
-## Project Reference
 
-The dashboard preview was provided as
-`PowerBI_Assignment4_Singh_Kamal_150826.pdf`. The project scope and
-data-model requirements are based on the supplied Sales & Customer
-Performance Dashboard BRD.
-
-## Notes
-
--   KPI values in this README are taken from the supplied dashboard
-    screenshot and represent the view shown in that file.
--   The BRD describes intended data preparation and modelling
-    requirements; verify the final `.pbix` implementation before
-    presenting each requirement as completed.
--   Do not publish confidential or sensitive business data in a public
-    repository.
 
 ------------------------------------------------------------------------
 
