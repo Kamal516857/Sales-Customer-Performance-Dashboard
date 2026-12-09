@@ -1,0 +1,9 @@
+ProductID,ProductName,Category,CostPrice
+P101,"Pro Laptop 15""",Electronics,750.0
+P102,Wireless Mouse,Accessories,12.5
+P103,Mechanical Keyboard,Accessories,45.0
+P104,27-inch Monitor,Electronics,180.0
+P105,Ergonomic Chair,Furniture,120.0
+P106,Standing Desk,Furniture,250.0
+P107,USB-C Docking Station,Accessories,35.0
+P108,Noise-Canceling Headphones,Electronics,110.0

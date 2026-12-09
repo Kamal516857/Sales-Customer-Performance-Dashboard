@@ -1,0 +1,11 @@
+CustomerID,CustomerName,Region,Segment
+C001,Acme Corp,North,Corporate
+C002,Global Tech,East,Corporate
+C003,John Smith,West,Consumer
+C004,Jane Doe,,Consumer
+C005,Apex Retail,South,Small Business
+C006,Vanguard Logistics,North,Corporate
+C007,Sarah Jenkins,East,Consumer
+C008,Horizon Media,,Small Business
+C009,Michael Chang,West,Consumer
+C010,Delta Solutions,South,Corporate
